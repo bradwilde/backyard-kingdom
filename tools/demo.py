@@ -2,7 +2,7 @@
 
 Run from the project root with Python, the packages in tools/requirements.txt
 and FFmpeg on PATH. Optionally supply --ffmpeg /path/to/ffmpeg.
-No emulator state is saved. The shot timings target the v1.0.0 cartridge ROM.
+No emulator state is saved. The shot timings target the slower Family mode build.
 """
 import argparse
 from functools import lru_cache
@@ -75,18 +75,26 @@ scenes=[
     (0,1,5,220,'CLIMB TO','THE TOP!','BACKYARD','#ff94b1'),
     (1,2,35,150,'DODGE THE','ACORN','TREEHOUSE','#80efb7'),
     (3,3,20,130,'RIDE THE','LIFT','DRIVEWAY','#ffad78'),
-    (0,0,2320,126,'CATCH THE','STARS!','BONUS ROUND','#ffdd65'),
+    (0,0,280,126,'CATCH THE','STARS!','BONUS ROUND','#ffdd65'),
     (1,4,107,138,'JUMP THE','GAP','WINTER YARD','#82e6ff'),
     (2,5,1,138,'BOUNCE','HIGH!','PLAYGROUND','#e1a0ff'),
-    (3,6,77,136,'DODGE THE','APPLES','CONSTRUCTION FORT','#ffa36b'),
+    (3,6,120,136,'DODGE THE','APPLES','CONSTRUCTION FORT','#ffa36b'),
     (1,7,5,158,'GRAB THE','LADDER','ROOFTOPS','#96bfff'),
-    (0,8,104,226,'GET ALL','3 STARS','GORILLA KINGDOM','#ffda65'),
-    (0,0,5317,138,'GORILLA','HUG!','YOU WIN!','#ff98b3')]
+    (0,8,114,226,'GET ALL','3 STARS','GORILLA KINGDOM','#ffda65'),
+    (0,0,84,138,'GORILLA','HUG!','YOU WIN!','#ff98b3')]
 assert sum(s[3] for s in scenes)==1800
 
 def position(i,t):
     h,y,k,*_=scenes[i]
-    return (h, [276,328,370,412][t//32]+t%32) if i==1 else (h,ix(h,y)+k+t)
+    if i == 1:
+        return h, [276, 328, 370, 412][t//32] + t%32
+    # Anchor the bonus and finale to actual clears, since the new pace
+    # changes both travel time and jump timing in earlier yards.
+    if i == 5:
+        return h, marks[h]['clear2'] + k + t
+    if i == 11:
+        return h, marks[h]['clear7'] + k + t
+    return h, ix(h,y) + k + t
 
 def write(im,x,y,word,col,scale=1,sp=6,heavy=False):
     d=ImageDraw.Draw(im)

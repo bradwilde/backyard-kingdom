@@ -1,10 +1,12 @@
-# Backyard Kingdom 1.0
+# Backyard Kingdom 1.1
 
 **[Download BackyardKingdom.gbc](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/BackyardKingdom.gbc)** · **[Watch the 30-second demo](#gameplay-demo)** · **[Get the offline player](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Play-Backyard-Kingdom.html)**
 
 [![The family and the gorilla wave under the backyard lights on the animated Press Start screen](design/previews/Backyard-Kingdom-Title.gif)](#gameplay-demo)
 
 A gorilla is waiting at the top of the yard for a high five. Can you get there before the next apple rolls down? Climb, jump and ride lifts through **eight single-screen yards** on ModRetro Chromatic or Game Boy Color. Play solo or pass one handheld back and forth.
+
+**New in 1.1** · [Family mode](#choosing-a-mode) gives you more time to jump. The first apple now takes about 3½ seconds to reach a standing player. Both modes are visible as soon as you press **Start**.
 
 ## Gameplay demo
 
@@ -16,7 +18,7 @@ The clips come from four fresh runs of the release ROM. Listen for each yard’s
 
 ## Choosing a mode
 
-The latest source build shows both modes above the portraits. Press **Up** for Family or **Down** for Arcade. The bright row and arrow show your choice. One mode applies to both players. The 1.0 downloads above have the original picker and pace.
+Press **Up** for **Family** or **Down** for **Arcade**. The bright row and arrow above the portraits show your choice. Family is selected when you first start the game. Both players share the same mode.
 
 ![Real-time comparison of the two mode choices and the opening apples](design/previews/Game-modes.gif)
 

@@ -15,9 +15,12 @@ from playtest import Run, ROM, root, stages
 
 def state_address():
     symbol_file=root/'build/Backyard Kingdom.gbc.debug/symbols.noi'
-    # The published cartridge uses this exact symbol from its release map.
+    # Both release maps put the Yard structure at the same address.
     # Other builds must use the symbol file from their own compiler run.
-    if sha256(ROM).hexdigest()=='af4826eae81dde4b2ccff4d686736e324ad965c01189a5fa95693778c16da989':
+    if sha256(ROM).hexdigest() in (
+        'af4826eae81dde4b2ccff4d686736e324ad965c01189a5fa95693778c16da989',
+        'a1468308817c7bd43112bc7b5e12a45f0cc59c60e5c7b53ae8de6ca518f08128',
+    ):
         return 0xC306+34
     symbols=symbol_file.read_text()
     # kingdom.h, SDCC byte alignment. Read hero through fall, before optional fields.

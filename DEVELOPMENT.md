@@ -37,13 +37,13 @@ python tools/stress.py --seed 9
 sh tools/checks/run.sh
 ```
 
-The controller tests use PyBoy and disposable saves. The stress test knows the address of the yard state for the exact 1.0.0 ROM by SHA-256. For another build, export debug symbols and put the matching file at `build/Backyard Kingdom.gbc.debug/symbols.noi`. The last command requires Clang and a POSIX shell. It tests the C movement and collision code with stub sound and scoring.
+The controller tests use PyBoy and disposable saves. The stress test identifies the 1.0.0 and 1.1.0 ROMs by SHA-256 and uses the matching address for the yard state. For another build, export debug symbols and put the matching file at `build/Backyard Kingdom.gbc.debug/symbols.noi`. The last command requires Clang and a POSIX shell. It tests the C movement and collision code with stub sound and scoring.
 
 ## Compare Family and Arcade
 
 With the current source build, run `python tools/compare_modes.py` from the project root to record the mode selector and first jump in each mode. The script saves a [side-by-side comparison](design/previews/Game-modes.gif) with the original timing.
 
-## Recreate the 1.0 demo
+## Recreate the 1.1 demo
 
 Install FFmpeg with H.264 and AAC support. The release video used FFmpeg 7.1. Allow about 2.5 GB of temporary disk space.
 
@@ -51,4 +51,4 @@ Install FFmpeg with H.264 and AAC support. The release video used FFmpeg 7.1. Al
 python tools/demo.py
 ```
 
-The script plays from the title to the win screen once per family member using controller input. It cuts together 30 seconds of footage with the matching game audio and adds a pixel-art panel alongside the complete playfield. It writes `build/Backyard-Kingdom-Demo.mp4`, regenerates [the previews](design/previews) and decodes the video to check all 1,800 playfield frames and every second of sound. The edit points are specific to the 1.0.0 ROM. If you change movement or scene timing, review the shots before sharing a new capture.
+The script plays from the title to the win screen once per family member using controller input. It cuts together 30 seconds of footage with the matching game audio and adds a pixel-art panel alongside the complete playfield. It writes `build/Backyard-Kingdom-Demo.mp4`, regenerates [the previews](design/previews) and decodes the video to check all 1,800 playfield frames and every second of sound. The edit points are specific to the 1.1.0 ROM. If you change movement or scene timing, review the shots before sharing a new capture.

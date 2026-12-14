@@ -2,7 +2,7 @@
 
 December 13, 2026 · Game Boy Color · 256 KiB
 
-[Play guide](GUIDE.md) · [Original 1.0 ROM](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/BackyardKingdom.gbc) · [Title screen](design/previews/Backyard-Kingdom-Title.gif) · [Player picker](design/previews/Selection.png)
+[Play guide](GUIDE.md) · [1.1 ROM](https://github.com/bradwilde/backyard-kingdom/releases/download/v1.1.0/BackyardKingdom.gbc) · [Original 1.0 ROM](https://github.com/bradwilde/backyard-kingdom/releases/download/v1.0.0/BackyardKingdom.gbc) · [Title screen](design/previews/Backyard-Kingdom-Title.gif) · [Player picker](design/previews/Selection.png)
 
 ## How to start
 
@@ -15,7 +15,7 @@ The updated picker shows both choices at once. Up selects Family, Down selects A
 | First yard, no input | First apple travel in 60 frames | First visible bump |
 | --- | --- | --- |
 | Family in 1.0 | 45 px | 140 frames |
-| Updated Family | 30 px | 209 frames |
+| Family in 1.1 | 30 px | 209 frames |
 | Arcade in both builds | 60 px | 105 frames |
 
 Measured from the first Y1 status bar in PyBoy. Family allows up to two rollers in yards 1–4 and three in yards 5–8. The first landing starts clear of rollers. The engine tests check a standing jump at each starting distance from 12 to 20 pixels. The [mode comparison](design/previews/Game-modes.gif) shows both openings at real speed, with a separate B press timed for each mode.
