@@ -1,4 +1,4 @@
-# Building Backyard Kingdom Arcade
+# Building Backyard Kingdom
 
 [Game and controls](README.md) · [Test results](QA.md)
 
@@ -6,7 +6,7 @@
 
 The release uses GB Studio 4.3.2. Open [project.gbsproj](project.gbsproj) and export the Game Boy Color ROM. Keep the project’s local engine plugin enabled. The one start scene calls [Play Backyard Kingdom](plugins/yard/events/eventYard.js), which runs the eight yards, both bonus rounds and the ending.
 
-For the scripts below, place the export at `build/Backyard Kingdom.gbc`. To test the published ROM without recompiling, download [BackyardKingdom.gbc](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/BackyardKingdom.gbc) and save it under that same local name.
+For the scripts below, place the export at `build/Backyard Kingdom.gbc`. To test the published ROM without recompiling, download [BackyardKingdom.gbc](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/BackyardKingdom.gbc) and save it under that same local name.
 
 Use Python 3.13 and a virtual environment. Run these commands from the project root.
 
@@ -16,7 +16,7 @@ python3 -m venv .venv
 python -m pip install -r tools/requirements.txt
 ```
 
-For the local player, export a GB Studio web build to `build/single-screen/` with `index.html` directly inside it. Run `python tools/portable.py` to generate `build/Play Backyard Kingdom.html`. This embeds the cartridge ROM and the browser runtime, including the emulator notice. The [offline player](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/Play-Backyard-Kingdom.html) in the release already contains both.
+For the local player, export a GB Studio web build to `build/single-screen/` with `index.html` directly inside it. Run `python tools/portable.py` to generate `build/Play Backyard Kingdom.html`. This embeds the cartridge ROM and the browser runtime, including the emulator notice. The [offline player](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Play-Backyard-Kingdom.html) in the release already contains both.
 
 To serve the separate web export on your computer, run `python tools/serve_preview.py` and visit the local address it prints. The browser uses local storage for high scores when available.
 

@@ -1,8 +1,8 @@
-# Backyard Kingdom Arcade playability audit
+# Backyard Kingdom playability audit
 
 December 13, 2026 · Game Boy Color · 256 KiB
 
-[Play guide](GUIDE.md) · [Cartridge ROM](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/BackyardKingdom.gbc) · [Title screen](design/previews/Backyard-Kingdom-Title.gif) · [Player picker](design/previews/Selection.png)
+[Play guide](GUIDE.md) · [Cartridge ROM](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/BackyardKingdom.gbc) · [Title screen](design/previews/Backyard-Kingdom-Title.gif) · [Player picker](design/previews/Selection.png)
 
 ## How to start
 

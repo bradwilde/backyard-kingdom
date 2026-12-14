@@ -1,6 +1,6 @@
-# Backyard Kingdom Arcade 1.0
+# Backyard Kingdom 1.0
 
-**[Download BackyardKingdom.gbc](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/BackyardKingdom.gbc)** · **[Watch the 30-second demo](#gameplay-demo)** · **[Get the offline player](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/Play-Backyard-Kingdom.html)**
+**[Download BackyardKingdom.gbc](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/BackyardKingdom.gbc)** · **[Watch the 30-second demo](#gameplay-demo)** · **[Get the offline player](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Play-Backyard-Kingdom.html)**
 
 [![The family and the gorilla wave under the backyard lights on the animated Press Start screen](design/previews/Backyard-Kingdom-Title.gif)](#gameplay-demo)
 
@@ -8,9 +8,9 @@ A gorilla is waiting at the top of the yard for a high five. Can you get there b
 
 ## Gameplay demo
 
-[![Thirty seconds of Backyard Kingdom, from player selection through the eight yards, star catch and fireworks](design/previews/Backyard-Kingdom-Demo.gif)](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/Backyard-Kingdom-Demo.mp4)
+[![Thirty seconds of Backyard Kingdom, from player selection through the eight yards, star catch and fireworks](design/previews/Backyard-Kingdom-Demo.gif)](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Backyard-Kingdom-Demo.mp4)
 
-[**Get the full video with sound**](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/Backyard-Kingdom-Demo.mp4) · 30 seconds · 1080p · 60 fps
+[**Get the full video with sound**](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Backyard-Kingdom-Demo.mp4) · 30 seconds · 1080p · 60 fps
 
 The clips come from four fresh runs of the release ROM. Listen for each yard’s tune, the chime when you catch a star and the victory music at the top.
 
@@ -30,7 +30,7 @@ You can finish even when the clock reaches zero. Stars are optional until the la
 
 ## Play in your browser
 
-[Download the offline player](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/Play-Backyard-Kingdom.html) and open the saved HTML file in a browser. The game is inside the file. Press **Enter**, use **← →** to pick a hero, then press **Z** to start.
+[Download the offline player](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/Play-Backyard-Kingdom.html) and open the saved HTML file in a browser. The game is inside the file. Press **Enter**, use **← →** to pick a hero, then press **Z** to start.
 
 | Action | Chromatic / GBC | Offline player |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ Open [project.gbsproj](project.gbsproj) with **GB Studio 4.3.2**. Choose **Play*
 
 - [Build and capture instructions](DEVELOPMENT.md) cover the artwork, ROM, browser export, demo and repeatable tests.
 - [Playability audit](QA.md) covers the 24 emulator finishes, both bonus rounds, record recovery and 153,600 stress-test frames.
-- [Release checksums](https://github.com/bradwilde/backyard-kingdom-arcade/releases/latest/download/SHA256SUMS.txt) identify the 256 KiB cartridge ROM, offline player and MP4.
+- [Release checksums](https://github.com/bradwilde/backyard-kingdom/releases/latest/download/SHA256SUMS.txt) identify the 256 KiB cartridge ROM, offline player and MP4.
 
 ## Credits
 

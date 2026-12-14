@@ -288,7 +288,7 @@ def export(folder, ffmpeg):
         "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-bf", "3", "-g", "120",
         "-af", "highpass=f=85,lowpass=f=8600,volume=3.25dB", "-c:a", "aac", "-b:a", "192k",
         "-ar", "48000", "-movflags", "+faststart",
-        "-metadata", "title=Backyard Kingdom Arcade | All eight yards",
+        "-metadata", "title=Backyard Kingdom | All eight yards",
         "-metadata", "comment=Gameplay captured from the Game Boy Color ROM", str(video)
     ], check=True)
 

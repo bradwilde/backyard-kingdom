@@ -1,4 +1,4 @@
-# Backyard Kingdom Arcade · Family play guide
+# Backyard Kingdom · Family play guide
 
 [Download and play](README.md) · [Jump to the eight routes](#which-way-do-i-go) · [Points and records](#power-ups-and-points)
 
