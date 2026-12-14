@@ -1,0 +1,13 @@
+ascended/refuged 12288 descended 9472 missed 0
+final star, lives 3, all gone 1
+jump under acorn, lives 3, jump 2
+thaw, lives 3, immunity 20
+critter drops after crack 1
+frozen 1
+shield consumed 1 lives 3
+bat clear 1 score 200 lives 3
+heart restored 1 lives 3
+spring star y 0
+one time pickup checks passed
+worst interval 575
+Random frames 38400000 resets 19096

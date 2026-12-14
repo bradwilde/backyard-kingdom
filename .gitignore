@@ -1,0 +1,26 @@
+# Local exports, emulator state and capture sessions
+/build/
+/save-states/
+/captures/
+/artifacts/
+/initial-project/
+/generated_images/
+*.sav
+*.srm
+*.ram
+*.rtc
+*.state
+*.gbc
+*.gb
+*.noi
+*.map
+*.sym
+*.mp4
+.codex*
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.env*
+# Prototype of the retired scrolling version
+/tools/decks.py
