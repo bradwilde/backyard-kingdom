@@ -2,7 +2,7 @@
 
 [Download and play](README.md) · [Jump to the eight routes](#which-way-do-i-go) · [Points and records](#power-ups-and-points)
 
-**Give the gorilla a high five!** Press Start to see the players. Pick Kaia, Max, Mom or Dad with Left and Right. Leave Family selected and press A or Start to play. Run right to the first ladder, hold Up, then go left. Climb again. Head right, climb the last ladder and run over to the gorilla. If an apple rolls your way, jump when it's about one character away.
+**Give the gorilla a high five!** Press **Start**. Look for the bright arrow beside **Family** at the top. Press **Up** to choose it. Pick Kaia, Max, Mom or Dad with **Left** or **Right**, then press **A** or **Start**. Run right to the first ladder, hold Up, then go left. Climb again. Head right, climb the last ladder and run over to the gorilla. If an apple rolls your way, jump when it's about one character away.
 
 ## Controls
 
@@ -25,11 +25,11 @@ If the demo starts, press Start for the player picker. Press B on the title scre
 
 ![Kaia selected in Family mode](design/previews/Selection.png)
 
-For two players, press Select in the picker, choose the first player, press A, choose the second player and press Start. Both get a turn on each yard. Hand over the game when the next player's name appears. Press A or Start when ready.
+For two players, pick the mode for both of you first. Press Select in the picker, choose the first player, press A, choose the second player and press Start. Both get a turn on each yard. Hand over the game when the next player's name appears. Press A or Start when ready.
 
-**Family** gives you unlimited tries. A bump sends you back to where you arrived on that floor. Look for the arrow. If you fall through a gap, climb back up and keep walking toward the gap. The game will help you jump.
+**Family** gives you unlimited tries. Apples roll more slowly, the gorilla waits longer between throws, and you can jump in place over the first apple. A bump sends you back to where you arrived on that floor. Look for the arrow. If you fall through a gap, climb back up and keep walking toward the gap. The game will help you jump.
 
-**Arcade** starts you with three hearts. The obstacles move faster. After losing the last heart, press A to retry the same yard with three hearts and your score from the start of that yard.
+**Arcade** starts you with three hearts. The rollers move faster. Press Down in the picker to choose Arcade. After losing the last heart, press A to retry the same yard with three hearts and your score from the start of that yard.
 
 ## Which way do I go?
 

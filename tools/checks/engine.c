@@ -98,8 +98,39 @@ void collisions(void){
  }
  puts("one time pickup checks passed");
 }
+void pacing(void){
+ // In the same opening second, the first Family apple travels half as
+ // far as its Arcade counterpart. The first landing stays clear.
+ for(int mode=0;mode<=1;mode++){
+  reset(0,mode,0);
+  assert(s.launch==(mode?54:120));
+  for(int i=0;i<60;i++)update();
+  assert(s.balls[0].x==(mode?68:98));
+  if(!mode)assert(open_lane(1) && open_lane(TOP));
+ }
+ // A child should be able to jump in place from one sprite width away.
+ for(int gap=12;gap<=20;gap++){
+  reset(0,0,0);
+  s.balls[0].x=s.x+gap;
+  s.pressed=J_B;update();s.pressed=0;
+  for(int t=0;t<40;t++)update();
+  assert(!s.hits && !s.jump && s.score==100 && s.balls[0].f==OFF);
+ }
+ for(int yard=0;yard<8;yard++){
+  reset(yard,0,0);
+  assert(open_lane(1));
+  for(int t=0;t<2400;t++){
+   ++s.phase;s.immunity=2;
+   yard_environment();yard_traffic();
+   int count=0;
+   for(int i=0;i<COUNT;i++)count+=s.balls[i].f!=OFF;
+   assert(count<=(yard<4?2:3));
+  }
+ }
+ puts("Opening rollers 30 vs 60 pixels in 60 ticks, standing jumps and Family roller caps passed");
+}
 int main(void){
- ladders();collisions();
+ ladders();collisions();pacing();
  int worst=0;
  for(int y=0;y<8;y++)for(int a=0;a<2;a++)for(int l=0;l<=2;l++)for(int pos=0;pos<8;pos++){
  reset(y,a,l);s.x=10+pos*16;s.f=pos%3;s.stars=pos%3;

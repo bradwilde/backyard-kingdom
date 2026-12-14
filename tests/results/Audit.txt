@@ -1,5 +1,5 @@
 UserWarning: Using SDL2 binaries from pysdl2-dll 2.32.10
-ROM af4826eae81dde4b2ccff4d686736e324ad965c01189a5fa95693778c16da989
-Max manual route, ending at frame 8657 score 19800 zero time, sound on all eight yards, bonus catch meter reached 6
+ROM a1468308817c7bd43112bc7b5e12a45f0cc59c60e5c7b53ae8de6ca518f08128
+Max manual route, ending at frame 8147 score 21925 zero time, sound on all eight yards, bonus catch meter reached 6
 Passed tie handling and clean, interrupted, corrupt and both-invalid score restores
 All eight pauses silenced the output and all eight resumes restored sound

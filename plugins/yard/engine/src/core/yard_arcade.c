@@ -134,14 +134,17 @@ static void title(void){
         }
     }
 }
+static void mode_label(uint8_t which){
+    label(10,8,s.arcade?"  ARCADE  ":"  FAMILY  ");
+    if(!which){set_bkg_tile_xy(10,8,190);set_bkg_tile_xy(19,8,191);}
+}
 static void choose(void){
     uint8_t which=0;
     title();
     for(;;){
-        yard_load(8);
+        yard_load(10);
         yard_music(4);
-        label(10,8,s.arcade?"  ARCADE  ":"  FAMILY  ");
-        if(!which){set_bkg_tile_xy(10,8,190);set_bkg_tile_xy(19,8,191);}
+        mode_label(which);
         label(10,14,"<       > ");
         label(14-(strlen(names[s.hero])>>1),14,names[s.hero]);
         label(10,15,s.duo?(which?" PLAYER 2":" PLAYER 1"):"   SOLO");
@@ -150,16 +153,22 @@ static void choose(void){
             yard_read();
             if(!(idle&127)){
                 label(0,17,"                    ");
-                switch((idle>>7)&3){
-                    case 0:label(2,17,which?"P2   A  PLAY":s.duo?"P1   A  READY":"A PLAY    B BACK");break;
-                    case 1:label(1,17,which?"B  BACK TO P1":s.duo?"SELECT  SOLO PLAY":"SELECT  TWO PLAYERS");break;
-                    case 2:label(2,17,"< >  PICK HERO");break;
-                    default:label(3,17,s.arcade?"THREE HEARTS":"UNLIMITED TRIES");
-                }
+                if(idle&128)label(1,17,which?"B  BACK TO P1":s.duo?"SELECT  SOLO PLAY":"SELECT  TWO PLAYERS");
+                else label(2,17,which?"P2   A  PLAY":s.duo?"P1   A  READY":"A PLAY    B BACK");
             }
             yard_actor(116,104,6+(ticks>>3)%6,0);
             yard_flush();
-            if(s.pressed)break;
+            if(s.pressed&(J_START|J_A|J_B|J_SELECT))break;
+            // Up always points at Family, Down at Arcade. Move the highlight
+            // without reloading portraits or restarting the menu tune.
+            if(s.pressed&(J_UP|J_DOWN)){
+                uint8_t next=!!(s.pressed&J_DOWN);
+                if(!which && next!=s.arcade){
+                    s.arcade=next;
+                    yard_picker(s.arcade,0);mode_label(0);
+                    yard_sound(Y_SELECT);
+                }
+            }else if(s.pressed&(J_LEFT|J_RIGHT))break;
             ++idle;
         }
         yard_sound(Y_SELECT);
@@ -173,8 +182,6 @@ static void choose(void){
         }else if(s.pressed&J_SELECT){
             if(which)s.hero=players[0].hero;
             which=0;s.duo^=1;
-        }else if(s.pressed&(J_UP|J_DOWN)){
-            if(!which)s.arcade^=1;
         }else if(s.pressed&(J_LEFT|J_RIGHT))s.hero=(s.hero+((s.pressed&J_LEFT)?3:1))&3;
     }
 }

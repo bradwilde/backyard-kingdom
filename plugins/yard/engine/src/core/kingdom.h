@@ -64,6 +64,7 @@ void yard_points(uint16_t amount) BANKED;
 void yard_frame(void) BANKED;
 void yard_party(uint8_t t) BANKED;
 void yard_load(uint8_t id) BANKED;
+void yard_picker(uint8_t mode,uint8_t load) BANKED;
 uint8_t yard_pause(uint8_t bonus) BANKED;
 void yard_hud(void) BANKED;
 void yard_actor(uint8_t x,uint8_t y,uint8_t pose,uint8_t flip) BANKED;

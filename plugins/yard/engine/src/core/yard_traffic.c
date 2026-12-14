@@ -17,8 +17,9 @@ void yard_seed(void) BANKED {
     spawn(&s.balls[0],0,s.stage&1?32:128);
     s.balls[0].dir=s.stage&1;
     spawn(&s.balls[1],2,s.stage&1?100:60);
-    if(s.arcade||s.stage>=4)spawn(&s.balls[2],1,s.stage&1?56:108);
-    s.launch=54;
+    // Family starts with a clear first landing, even in the later yards.
+    if(s.arcade)spawn(&s.balls[2],1,s.stage&1?56:108);
+    s.launch=s.arcade?54:120;
     s.pest_f=1;s.pest_x=s.stage&1?24:136;
     s.pest_y=ground(1,s.pest_x);
     s.pest_active=s.stage==1 || s.stage==4 || s.stage==6 || s.stage==7;
@@ -52,7 +53,9 @@ static uint8_t touch(uint8_t x,uint8_t bottom){
     }
     if(gap>8)return 0;
     if(s.jump && s.y+8<=bottom){
-        if(gap<=3){
+        // A slow roller can take longer than a standing jump to pass the
+        // player's centre. Count a clear jump as soon as its edge passes.
+        if(!s.arcade || gap<=3){
             if(s.seconds){
                 if(s.chain && s.combo<3)++s.combo;
                 s.chain=146;
@@ -87,8 +90,9 @@ static void advance(Roller *p){
         if(!--p->warn)drop(p);
         return;
     }else{
-        // Quarter-pixel drift with downhill acceleration and heavier tires.
-        uint8_t speed=3+s.arcade+s.lap+(s.stage==2);
+        // Arcade measures quarter pixels. Family uses eighths, so the
+        // player has longer to react without slowing any input or timers.
+        uint8_t speed=4+s.lap+(s.stage==2);
         if(s.map.slope[f] && (s.map.slope[f]>0)==p->dir){
             if(++p->hit>64)p->hit=65;
             speed+=p->hit>>5;
@@ -96,11 +100,12 @@ static void advance(Roller *p){
         if(s.stage==7){
             uint8_t beat=(s.phase+p->style*16)&63;
             if(beat<14)speed=0;
-            else if(beat<30)speed=7+s.phase_id;
+            else if(beat<30)speed=(s.arcade?7:6)+s.phase_id;
         }
         p->speed+=speed;
-        uint8_t dx=p->speed>>2;
-        p->speed&=3;
+        uint8_t dx;
+        if(s.arcade){dx=p->speed>>2;p->speed&=3;}
+        else{dx=p->speed>>3;p->speed&=7;}
         uint8_t end=p->dir?s.map.right[f]+4:s.map.left[f]-4;
         if(delta(end,p->x)<=dx)p->x=end;
         else if(p->dir)p->x+=dx;else p->x-=dx;
@@ -108,7 +113,7 @@ static void advance(Roller *p){
             if(!f){p->f=OFF;return;}
             if(p->x+4<s.map.left[f-1] || p->x>s.map.right[f-1]+4){
                 p->dir^=1;p->turn=1;
-            }else if(open_lane(f-1))p->warn=4;
+            }else if(open_lane(f-1))p->warn=s.arcade?4:18;
             else if(!p->turn && s.stage>1){p->dir^=1;p->turn=1;}
         }else if(f && s.map.gap==f && missing() && p->x>s.map.lo && p->x<s.map.hi){
             if(open_lane(f-1)){drop(p);return;}
@@ -118,7 +123,7 @@ static void advance(Roller *p){
             uint8_t i=(f-1)*2+((p->style>>1)&1);
             if((s.stage || s.arcade) && s.map.kind[i]==NORMAL && delta(p->x,s.map.rung[i])<=1 &&
                (((p->style+f)&1) || (s.arcade && delta(p->x,s.x)<30))){
-                p->x=s.map.rung[i];p->warn=s.arcade?18:30;
+                p->x=s.map.rung[i];p->warn=s.arcade?18:42;
             }
         }
         p->y=ground(f,p->x);
@@ -168,7 +173,9 @@ void yard_traffic(void) BANKED {
         !s.jump && delta(s.x,58+s.swing)<7)yard_hit();
     critter();
     Roller *empty=0;
-    for(uint8_t i=0;i<COUNT;i++){
+    // Extra travel time must not leave a roller on every floor.
+    uint8_t limit=s.arcade?COUNT:(s.stage<4?2:3);
+    for(uint8_t i=0;i<limit;i++){
         Roller *p=&s.balls[i];
         if(p->f==OFF)empty=p;
         else advance(p);
@@ -179,7 +186,7 @@ void yard_traffic(void) BANKED {
         if(!--s.launch){
             spawn(empty,TOP,s.stage&1?39:121);
             event_pose(THROW,15);
-            s.launch=(s.arcade?84:113)-s.stage*4-s.phase_id*6;
+            s.launch=(s.arcade?84:180)-s.stage*4-s.phase_id*6;
             yard_sound(Y_LAUNCH);
         }
     }

@@ -14,6 +14,12 @@ A gorilla is waiting at the top of the yard for a high five. Can you get there b
 
 The clips come from four fresh runs of the release ROM. Listen for each yard’s tune, the chime when you catch a star and the victory music at the top.
 
+## Choosing a mode
+
+The latest source build shows both modes above the portraits. Press **Up** for Family or **Down** for Arcade. The bright row and arrow show your choice. One mode applies to both players. The 1.0 downloads above have the original picker and pace.
+
+![Real-time comparison of the two mode choices and the opening apples](design/previews/Game-modes.gif)
+
 ## Play your first yard
 
 1. Press **Start**. Pick **Kaia, Max, Mom or Dad** with Left and Right. Leave **Family** selected and press **A**.
@@ -24,7 +30,7 @@ You can finish even when the clock reaches zero. Stars are optional until the la
 
 | Family | Arcade |
 | --- | --- |
-| Unlimited tries. A bump puts you back on the same floor. If you fall through a gap, climb back up and the game helps you clear it on the next try. | Faster obstacles and three hearts. Out of hearts? Press **A** to retry the same yard with your score from the start of that yard. |
+| Slower rolls and unlimited tries. A bump puts you back on the same floor. If you fall through a gap, climb back up and the game helps you clear it on the next try. | Faster obstacles and three hearts. Out of hearts? Press **A** to retry the same yard with your score from the start of that yard. |
 
 **Two players** · On the player screen, press **Select**. Pick the first hero and press **A**. Pick the second and press **Start**. Both players get a turn in each yard. Pass the handheld when the other name appears.
 

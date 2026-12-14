@@ -39,7 +39,11 @@ sh tools/checks/run.sh
 
 The controller tests use PyBoy and disposable saves. The stress test knows the address of the yard state for the exact 1.0.0 ROM by SHA-256. For another build, export debug symbols and put the matching file at `build/Backyard Kingdom.gbc.debug/symbols.noi`. The last command requires Clang and a POSIX shell. It tests the C movement and collision code with stub sound and scoring.
 
-## Recreate the demo
+## Compare Family and Arcade
+
+With the current source build, run `python tools/compare_modes.py` from the project root to record the mode selector and first jump in each mode. The script saves a [side-by-side comparison](design/previews/Game-modes.gif) with the original timing.
+
+## Recreate the 1.0 demo
 
 Install FFmpeg with H.264 and AAC support. The release video used FFmpeg 7.1. Allow about 2.5 GB of temporary disk space.
 

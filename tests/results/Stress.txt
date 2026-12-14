@@ -1,19 +1,19 @@
 UserWarning: Using SDL2 binaries from pysdl2-dll 2.32.10
-ROM af4826eae81dde4b2ccff4d686736e324ad965c01189a5fa95693778c16da989 seed 721
-Family 1 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 2991, 'changes': 1149, 'jump': 98, 'quit_cancel': 13, 'pause': 25, 'ladder': 15}
-Family 2 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3098, 'changes': 1108, 'jump': 96, 'quit_cancel': 12, 'pause': 24, 'ladder': 17}
-Family 3 4800 frames, decks [0, 1] peak 10 {'combined': 3166, 'changes': 1061, 'jump': 91, 'quit_cancel': 12, 'pause': 23, 'ladder': 13, 'fall': 4}
-Family 4 4800 frames, decks [0, 1, 2] peak 10 {'combined': 3127, 'changes': 1026, 'jump': 87, 'quit_cancel': 13, 'pause': 25, 'ladder': 21, 'fall': 4}
-Family 5 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 2899, 'changes': 1102, 'jump': 83, 'quit_cancel': 12, 'pause': 23, 'ladder': 19, 'spring': 3}
-Family 6 4800 frames, decks [0, 1, 2, 3] peak 10 {'changes': 1147, 'combined': 3396, 'jump': 92, 'quit_cancel': 12, 'pause': 24, 'ladder': 16}
-Family 7 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3032, 'changes': 1150, 'jump': 99, 'quit_cancel': 12, 'pause': 24, 'ladder': 17}
-Family 8 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 2992, 'changes': 1095, 'jump': 88, 'quit_cancel': 12, 'pause': 24, 'ladder': 23}
-Arcade 1 4800 frames, decks [0, 1, 2, 3] peak 10 {'changes': 1105, 'combined': 3164, 'jump': 90, 'quit_cancel': 12, 'pause': 24, 'ladder': 13, 'retries': 3}
+ROM a1468308817c7bd43112bc7b5e12a45f0cc59c60e5c7b53ae8de6ca518f08128 seed 721
+Family 1 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3091, 'changes': 1022, 'jump': 82, 'quit_cancel': 13, 'pause': 25, 'ladder': 25}
+Family 2 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3239, 'changes': 1125, 'jump': 93, 'quit_cancel': 13, 'pause': 25, 'ladder': 17}
+Family 3 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3131, 'changes': 1080, 'jump': 94, 'quit_cancel': 12, 'pause': 24, 'ladder': 11, 'fall': 2}
+Family 4 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3045, 'changes': 1059, 'jump': 87, 'quit_cancel': 13, 'pause': 25, 'ladder': 20, 'fall': 3}
+Family 5 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3016, 'changes': 1099, 'jump': 95, 'quit_cancel': 12, 'pause': 24, 'ladder': 20, 'spring': 3}
+Family 6 4800 frames, decks [0, 1, 2] peak 10 {'changes': 1065, 'combined': 3097, 'jump': 91, 'quit_cancel': 13, 'pause': 25, 'ladder': 10}
+Family 7 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 2960, 'changes': 1139, 'jump': 98, 'quit_cancel': 12, 'pause': 24, 'ladder': 12}
+Family 8 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3216, 'changes': 1060, 'jump': 82, 'quit_cancel': 12, 'pause': 24, 'ladder': 19}
+Arcade 1 4800 frames, decks [0, 1, 2, 3] peak 10 {'changes': 1105, 'combined': 3164, 'jump': 89, 'quit_cancel': 12, 'pause': 24, 'ladder': 13, 'retries': 3}
 Arcade 2 4800 frames, decks [0, 1, 2, 3] peak 10 {'changes': 1111, 'jump': 78, 'combined': 3091, 'quit_cancel': 13, 'pause': 25, 'ladder': 19, 'retries': 5}
-Arcade 3 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3029, 'changes': 1172, 'jump': 84, 'quit_cancel': 12, 'pause': 23, 'ladder': 17, 'retries': 1, 'fall': 4}
+Arcade 3 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3029, 'changes': 1172, 'jump': 83, 'quit_cancel': 12, 'pause': 23, 'ladder': 17, 'retries': 1, 'fall': 4}
 Arcade 4 4800 frames, decks [0, 1, 2] peak 10 {'combined': 3118, 'changes': 1168, 'jump': 92, 'quit_cancel': 13, 'pause': 25, 'ladder': 24, 'fall': 8, 'retries': 1}
 Arcade 5 4800 frames, decks [0, 1, 2, 3] peak 10 {'changes': 1124, 'combined': 3339, 'jump': 83, 'quit_cancel': 12, 'pause': 24, 'ladder': 14, 'spring': 9, 'retries': 6}
 Arcade 6 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 2914, 'changes': 1057, 'jump': 86, 'quit_cancel': 13, 'pause': 25, 'ladder': 14, 'fall': 1, 'retries': 1}
-Arcade 7 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3577, 'changes': 1102, 'jump': 91, 'ladder': 22, 'quit_cancel': 13, 'pause': 25, 'retries': 3, 'fall': 1}
+Arcade 7 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3242, 'changes': 1053, 'jump': 92, 'ladder': 23, 'quit_cancel': 12, 'pause': 24, 'retries': 4}
 Arcade 8 4800 frames, decks [0, 1, 2, 3] peak 10 {'combined': 3152, 'changes': 1033, 'jump': 79, 'quit_cancel': 13, 'pause': 25, 'ladder': 15, 'retries': 1}
-Passed 76800 stress frames, peak sprites per line 10 {'combined': 50085, 'changes': 17710, 'jump': 1417, 'quit_cancel': 199, 'pause': 388, 'ladder': 279, 'fall': 22, 'spring': 12, 'retries': 21}
+Passed 76800 stress frames, peak sprites per line 10 {'combined': 49844, 'changes': 17472, 'jump': 1404, 'quit_cancel': 200, 'pause': 391, 'ladder': 273, 'fall': 18, 'spring': 12, 'retries': 22}

@@ -282,3 +282,6 @@ void yard_extras(void) BANKED {
 
 from splash import compile_card
 compile_card(CORE,ART,font,letters,tile,pixels,palette,array,rgb)
+
+from picker import compile_picker
+compile_picker(CORE,tile,array,palette)

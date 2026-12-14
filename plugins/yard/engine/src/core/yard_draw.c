@@ -86,6 +86,7 @@ void yard_load(uint8_t id) BANKED {
     if(id>=8){
         win_pos_y=144;
         yard_portrait(s.hero);
+        if(id==10)yard_picker(s.arcade,1);
     }else{
         static const uint8_t attrs[20]={3,3,3,4,5,5,5,5,5,5,5,5,5,5,3,5,5,5,5,5};
         yard_gorilla(id);

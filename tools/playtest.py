@@ -193,6 +193,37 @@ def title_flow():
     finally:r.stop()
     print('Passed title, held Start, picker idle, Back, Max selection and fresh start')
 
+def mode_picker():
+    """Both mode cards stay visible while either player chooses a hero."""
+    r=Run()
+    try:
+        r.tap('start',30)
+        panel=lambda:r.game.screen.image.crop((0,0,160,56)).tobytes()
+        family=panel()
+        assert "FAMILY" in r.text(8)
+        r.tap('up')
+        assert panel()==family
+        r.tick('down',145)
+        arcade=panel()
+        assert "ARCADE" in r.text(8) and arcade!=family
+        r.tap('right',24)
+        assert panel()==arcade and "MAX" in r.text(14)
+        r.tap('down')
+        assert panel()==arcade
+        r.tap('select')
+        r.tap('a')
+        r.tap('up')
+        assert "PLAYER 2" in r.text(15) and panel()==arcade
+        r.tap('b')
+        r.tap('up')
+        assert "PLAYER 1" in r.text(15) and panel()==family
+        r.tap('select')
+        r.tap('start')
+        r.wait('Y1')
+        assert "FAM" in r.text()
+    finally:r.stop()
+    print('Passed visible mode cards, directional choice, hero changes, shared mode and return to solo')
+
 def controls():
     r=Run()
     try:
@@ -317,5 +348,5 @@ def matrix():
     expected={(1,253),(2,19),(3,2),(4,6),(5,7),(6,253),(7,19),(8,2)}
     assert expected<=collected,expected-collected
     print('All eight yards gave the expected pickup indicator')
-    title_flow();controls();recovery();records()
+    title_flow();mode_picker();controls();recovery();records()
 if __name__=='__main__':matrix()

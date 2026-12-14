@@ -1,12 +1,12 @@
 UserWarning: Using SDL2 binaries from pysdl2-dll 2.32.10
-Testing 262144 bytes b2313061be01f7e5f965d987a694ab96406c93b5437812375bb9f38b2ce8aa1d
-Family Kaia direct 1 player(s) 1 finish(es) 0 retries 28775
-Family Kaia direct 2 player(s) 1 finish(es) 0 retries 28775
+Testing 262144 bytes 57b05b22ffdf8a7691d844cfd480b97d1274cfc260c18fc94dad00a7d4220ec8
+Family Kaia direct 1 player(s) 1 finish(es) 0 retries 26800
+Family Kaia direct 2 player(s) 1 finish(es) 0 retries 26800
 Family Kaia alternate 1 player(s) 1 finish(es) 0 retries 28025
 Family Kaia alternate 2 player(s) 1 finish(es) 0 retries 28025
-Family Max direct 1 player(s) 1 finish(es) 0 retries 28775
+Family Max direct 1 player(s) 1 finish(es) 0 retries 26800
 Family Max alternate 1 player(s) 1 finish(es) 0 retries 28025
-Family Mom direct 1 player(s) 1 finish(es) 0 retries 28775
+Family Mom direct 1 player(s) 1 finish(es) 0 retries 26800
 Family Mom alternate 1 player(s) 1 finish(es) 0 retries 28025
 Family Dad direct 1 player(s) 3 finish(es) 0 retries 65535
 Family Dad alternate 1 player(s) 1 finish(es) 0 retries 28025
@@ -20,9 +20,10 @@ Arcade Mom direct 1 player(s) 1 finish(es) 0 retries 28725
 Arcade Mom alternate 1 player(s) 1 finish(es) 0 retries 29750
 Arcade Dad direct 1 player(s) 3 finish(es) 0 retries 65535
 Arcade Dad alternate 1 player(s) 1 finish(es) 0 retries 29750
-24 endings, 336 bonus stars, 147364 frames, peak sprites per scanline 10
+24 endings, 336 bonus stars, 146716 frames, peak sprites per scanline 10
 All eight yards gave the expected pickup indicator
 Passed title, held Start, picker idle, Back, Max selection and fresh start
+Passed visible mode cards, directional choice, hero changes, shared mode and return to solo
 Passed demo, start, pause, B jump, exit, Arcade hearts and retry
 Passed broken ladder refuge and exit, held Up, Family gap recovery, missed stars and return
 Passed initials editing, full emulator restart, high scores, personal best and separate modes
